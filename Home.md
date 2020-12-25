@@ -1,5 +1,5 @@
-# React make root divheight 100%
-`
+# Make root div height 100%
+```
 html, body, div#root, div.app {
   height: 100%;
 }
@@ -7,5 +7,6 @@ html, body, div#root, div.app {
 div.app {
   background-color: white;
 }
-`
+```
+
 
